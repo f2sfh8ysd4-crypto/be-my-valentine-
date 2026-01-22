@@ -21,7 +21,7 @@ const getRandomNumber = (num) => {return Math.floor(Math.random() * (num + 1));}
   //raunaway button
   const runawayButtonLogic = (button) => {
     const moveButton = function () {
-      if (this.textContent.trim() === "Say yes or else...") {
+      if (this.textContent.trim() === "Say yes or else nigger boy..") {
         const top = getRandomNumber(window.innerHeight - this.offsetHeight);
         const left = getRandomNumber(window.innerWidth - this.offsetWidth);
   
@@ -54,7 +54,7 @@ const getRandomNumber = (num) => {return Math.floor(Math.random() * (num + 1));}
       yesButton.style.fontSize = `${fontSize}px`;
   
       //no button text
-      const messages = ["No","Are you sure?","Babyy please?","Don't do this to me :(","Say yes or else...",];
+      const messages = ["No","Are you sure?","whyyyaa :( ?"," ur a meanie ","Say yes or else nigger boy..",];
   
       if (noClickCount === 4) {
         const newButton = document.createElement("button");
@@ -90,8 +90,7 @@ const getRandomNumber = (num) => {return Math.floor(Math.random() * (num + 1));}
   
     //yes page
     valentineQuestion.innerHTML = `
-      <img src="./images/image7.gif" alt="Celebration duckie" style="display: block; margin: 0 auto; width: 200px; height: auto;"/>
-      Congratulations!!<br>
+     https://tenor.com/view/peach-cat-goma-peach-and-goma-mocha-cat-peachy-cat-gif-83877262415109971
       <span style="font-size: 20px; color: #bd1e59;">You have scored a baddie for Valentine's Day! <3</span>
     `;
     valentineQuestion.style.textAlign = "center"; 
@@ -154,4 +153,5 @@ const getRandomNumber = (num) => {return Math.floor(Math.random() * (num + 1));}
   
     move();
   }
+
   
